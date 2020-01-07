@@ -1,7 +1,7 @@
 ### Interface Board
 It is recommended to begin with the top side starting with the ICs and then the capacitors, resistors and LEDs.
 
-It's a good idea to check for continuity between +3V3 and GND after every IC. Because the supply voltage goes everywhere, it would be hard to find if you when there is a bridge.
+It's a good idea to check for continuity between +3V3 and GND after every IC. Because the supply voltage goes everywhere, it would be hard to find when there is a bridge.
 
 The connector P2 is optional. You'll need it if you want to program the UltraPIF using the UART adapter. But you can also use the debug ports for programming or solder some wires to the UART lines.
 
