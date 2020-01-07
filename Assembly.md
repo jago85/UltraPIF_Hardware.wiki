@@ -17,7 +17,7 @@ The LEDs have cathode markings on the bottom side. All cathodes are connected to
 
 Solder the parts on the bottom side when you're done with the top side.
 
-Start with the connector P1. Be very careful. Do not use to much solder as it will be hart to impossible the remove bridges under the connector. Do not apply to much force to the pins as you may shift them inside.
+Start with the connector P1. Be very careful. Do not use to much solder as it will be hard to impossible to remove bridges under the connector. Do not apply to much force to the pins as you may shift them inside.
 
 If you want to program the UltraPIF using the UART, you should close the BL jumper.
 
