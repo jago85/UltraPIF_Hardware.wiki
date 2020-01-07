@@ -38,9 +38,9 @@ Connect the XTAL pad of the UltraPIF Adapter board to pin 6 of the MX8330 or pin
 
 *You may use the pad of the removed crystal which is connected to the respective pin.*
 
-![MX8330 connections](./images/MX8330_connections.jpg)
+![MX8330 connections](./images/mx8330_connections.jpg)
 
-![MX8350 connections](./images/MX8350_connections.jpg)
+![MX8350 connections](./images/mx8350_connections.jpg)
 Original photo: https://nintendo64.fandom.com/wiki/NUS-CPU(P)-02
 
 *You may use the pad of the removed crystal which is connected to the respective pin.*
