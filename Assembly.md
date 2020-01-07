@@ -25,7 +25,7 @@ If you want to program the UltraPIF using the UART, you should close the BL jump
 ![Interface bottom](./images/interface_bottom.jpg)
 
 ### Adapter Board
-As with the Interface board, be very careful with the connector. Do not use to much solder as it will be hart to impossible the remove bridges under the connector. Do not apply to much force to the pins as you may shift them inside.
+As with the Interface board, be very careful with the connector. Do not use to much solder as it will be hard to impossible to remove bridges under the connector. Do not apply to much force to the pins as you may shift them inside.
 
 ![Adapter Board](./images/adapter_board.jpg)
 
