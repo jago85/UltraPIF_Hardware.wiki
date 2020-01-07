@@ -17,7 +17,7 @@ Mount the LED board to where the original LED was.
 
 *Pay attention to the GND and +3V3 markings.*
 
-GND is directly connected on the pad. For +3.3V you have to short-circuit the current limiting resistor of the original N64. If your N64 has a 0603 sized resistor (R31), you can simply use a 0603 jumper and solder it over the resistor. Other revisions use a resistor array (RA1). You can solder a wire over the two array pads (don't short the other resistors in the array) or drag +3.3V from another point directly to the LED.
+GND is directly connected to the pad. For +3.3V you have to short-circuit the current limiting resistor of the original LED. If your N64 has a 0603 sized resistor (R31), you can simply use a 0603 jumper and solder it over the resistor. Other revisions use a resistor array (RA1). You can drag +3.3V from another point directly to the LED or solder a wire over the two array pads (don't short the other resistors in the array).
 
 ![LED installed](./images/led_installed.jpg)
 
@@ -25,8 +25,8 @@ GND is directly connected on the pad. For +3.3V you have to short-circuit the cu
 First remove the video crystal **and** the two load capacitors.
 
 *It seems that the crystal for the video clock is always labelled X1 over the different revisions.
-If your console has two MX8330 PLLs, the PLL (U7) for the video clock sits more near the RCP.
-If you have a newer version with the combined PLL MX8350 the video crystal is below the PLL (U17).*
+If your console has two MX8330 PLLs, the PLL for the video clock (U7) sits more near the RCP.
+If you have a version with the combined PLL MX8350 the video crystal is below the PLL (U17).*
 
 Lift frequency selection pin of the PLL chip, so that it is not connected to the board any more. Don't break the pin, you'll need it later.
 
