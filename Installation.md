@@ -5,7 +5,7 @@ Most differences which matter to the UltraPIF are concerning the PLL chips. Newe
 Remove the original PIF-NUS chip (U6) using hot air. It's best to keep the chip in a safe place just in case you need it someday.
 
 ### Adapter Board
-Solder the Adapter board to where the original PIF was placed. Pay attention that the R, G and G pads are at the bottom.
+Solder the Adapter board to where the original PIF was placed. Pay attention that the R, G and B pads are at the bottom.
 
 ![Adapter installed](./images/adapter_installed.jpg) 
 ![Adapter installed](./images/adapter_installed2.jpg)
